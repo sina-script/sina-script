@@ -15,7 +15,7 @@ const personalInfromation = {
 ```python
 educational_inforamtion = {
   "level":"Diploma",
-  "university":"Science and Research Branch",
+  "university":"Pardis Branch",
   "skills":"Javascript, React js, Next js, Python, Django, ..."
 }
 ```
