@@ -79,6 +79,9 @@ educational_inforamtion = {
       <a>
     <img src="https://github.com/sina-script/sina-script/blob/main/icons8-machine-learning-48.png?raw=true" width="50px">
   </a>
+        <a>
+    <img src="https://github.com/sina-script/sina-script/blob/main/icons8-linux-96 (1).png?raw=true" width="50px">
+  </a>
   
 </p>
 
